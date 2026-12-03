@@ -52,9 +52,6 @@ warp-common: &warp-common
   private-key: yOMXeDj41XqrkZbdil0wtWudB4jN0GCEfMIcr7rGPk0=
   public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
   allowed-ips: ['0.0.0.0/0', '::/0']
-  # ip-stack:
-    # mode: mips
-    # mode: gvisor
   PersistentKeepalive: 25
   reserved: [117, 243, 157]
   udp: true

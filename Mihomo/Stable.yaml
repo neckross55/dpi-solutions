@@ -777,7 +777,7 @@ proxy-groups:
   type: select
   icon: https://res.cloudinary.com/dbulfrlrz/image/upload/v1703162849/static/logos/icons/vpn_f9embt.svg    
   proxies:
-    - Llinonix
+    - Llimonix
   url: https://cp.cloudflare.com/generate_204
 
 # Вспомогательные группы

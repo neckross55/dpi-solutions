@@ -781,16 +781,16 @@ proxy-groups:
   url: https://cp.cloudflare.com/generate_204
 
 # Вспомогательные группы
-- name: Llinonix
+- name: Llimonix
   type: select
   include-all-proxies: true
   proxies:
     - 🔓 Без VPN
-    - ⚡️ Auto Llinonix
+    - ⚡️ Auto Llimonix
   filter: "🌍"
   icon: https://raw.githubusercontent.com/codelabhq/icons/main/relay-icon.svg
 
-- name: ⚡️ Auto Llinonix
+- name: ⚡️ Auto Llimonix
   type: url-test
   include-all-proxies: true
   filter: "🌍"

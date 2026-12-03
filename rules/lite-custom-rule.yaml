@@ -1,3 +1,4 @@
+# Тут все, что требует смены IP
 payload:
   - DOMAIN-SUFFIX,ntc.party
   - DOMAIN-SUFFIX,rutracker.org
@@ -16,6 +17,7 @@ payload:
   - DOMAIN-SUFFIX,kilo.ai
   - DOMAIN-SUFFIX,openrouter.ai
 
+# Порно
   - DOMAIN-SUFFIX,webcamarchivos.com
   - DOMAIN-SUFFIX,rapidgator.net
   - DOMAIN-SUFFIX,allthefallen.moe
@@ -30,6 +32,12 @@ payload:
   - DOMAIN-SUFFIX,f95zone.to
   - DOMAIN-SUFFIX,pornolab.net
   - DOMAIN-KEYWORD,pornolab
+  - DOMAIN-SUFFIX,chan.sankakucomplex.com
+  # - DOMAIN-SUFFIX,sankakucomplex.com
+  # - DOMAIN-KEYWORD,sankakucomplex
+  # - DOMAIN-SUFFIX,iwara.tv
+  # - DOMAIN-KEYWORD,iwara
+  - DOMAIN-SUFFIX,dlsite.com
 
   # Нововведение, ии от гугла перестал работать напрямую
   # - DOMAIN-SUFFIX,google.com
@@ -40,12 +48,9 @@ payload:
   - DOMAIN-SUFFIX,fastmail.com
   - DOMAIN-SUFFIX,mailfence.com
 
-  - DOMAIN-SUFFIX,dlsite.com
   - DOMAIN-SUFFIX,scribd.com
   - DOMAIN-KEYWORD,gemini
   - DOMAIN-KEYWORD,gemini.gstatic.com
-  
-  - DOMAIN-SUFFIX,chan.sankakucomplex.com
 
   # Google Gemini / AI Studio
   - DOMAIN-SUFFIX,gemini.google.com
@@ -65,3 +70,9 @@ payload:
   - DOMAIN-SUFFIX,generativeai.google
   - DOMAIN,aisandbox-pa.googleapis.com
   - DOMAIN,robinfrontend-pa.googleapis.com
+
+  # Для rutor.info и rutor.is
+  - DOMAIN-SUFFIX,rutor.info
+  - DOMAIN-SUFFIX,rutor.is
+
+  - DOMAIN-KEYWORD,musixmatch

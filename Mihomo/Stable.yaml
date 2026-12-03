@@ -67,7 +67,7 @@ warp-masque: &warp-masque
   remote-dns-resolve: true
   dns: [1.1.1.1, 1.0.0.1, 2606:4700:4700::1111, 2606:4700:4700::1001]
 
-x-default-interval: &default-interval 86400
+# x-default-interval: &default-interval 86400
 x-check-interval: &check-interval 300
 x-health-url: &health-url http://speed.cloudflare.com/
 

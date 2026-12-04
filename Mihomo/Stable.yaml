@@ -90,14 +90,14 @@ proxies:
     <<: *warp-masque
     server: pl.llimonix.pw
     port: 443
-  - name: "[🌍] 🇷🇺 Россия"
-    <<: *warp-common
-    server: ru0.llimonix.pw
-    port: 4500
-  - name: "[🌍 MQ] 🇷🇺 Россия"
-    <<: *warp-masque
-    server: ru0.llimonix.pw
-    port: 443
+  # - name: "[🌍] 🇷🇺 Россия"
+  #   <<: *warp-common
+  #   server: ru0.llimonix.pw
+  #   port: 4500
+  # - name: "[🌍 MQ] 🇷🇺 Россия"
+  #   <<: *warp-masque
+  #   server: ru0.llimonix.pw
+  #   port: 443
   - name: "[🌍] 🇫🇮 Финляндия"
     <<: *warp-common
     server: fi.llimonix.pw

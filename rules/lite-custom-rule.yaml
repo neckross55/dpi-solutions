@@ -76,3 +76,7 @@ payload:
   - DOMAIN-SUFFIX,rutor.is
 
   - DOMAIN-KEYWORD,musixmatch
+
+  # Для nvidia api
+  - DOMAIN-KEYWORD,build.nvidia
+  - DOMAIN-KEYWORD,integrate.api.nvidia

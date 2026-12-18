@@ -78,5 +78,4 @@ payload:
   - DOMAIN-KEYWORD,musixmatch
 
   # Для nvidia api
-  - DOMAIN-KEYWORD,build.nvidia
-  - DOMAIN-KEYWORD,integrate.api.nvidia
+  - DOMAIN-KEYWORD,nvidia
